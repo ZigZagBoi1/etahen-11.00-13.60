@@ -25,9 +25,9 @@ uint64_t g_sym_map_1400[] = {
     0x1C35168,          // KERNEL_SYM_MINI_SYSCORE_BIN [K] 0xf55168
     0x0330540,          // KERNEL_SYM_SCESBLAUTHMGRVERIFYHEADER [F] 14.22 function_map verifyHeader
     0x059CF10,          // KERNEL_SYM_SCESBLSERVICEMAILBOX [K] -0x7430f0
-    0x2C485E8,          // KERNEL_SYM_CTXTABLE_MTX [D] allproc delta from 13.60, needs live check
-    0x2C48608,          // KERNEL_SYM_CTXSTATUS [D] CTXTABLE_MTX + 0x20
-    0x2C48618,          // KERNEL_SYM_CTXTABLE [D] CTXTABLE_MTX + 0x30
+    0x3ABC020,          // KERNEL_SYM_CTXTABLE_MTX [V] kernel dump: mutex near crypt_singleton, lock=4
+    0x3ABC040,          // KERNEL_SYM_CTXSTATUS [V] CTXTABLE_MTX + 0x20
+    0x3ABC050,          // KERNEL_SYM_CTXTABLE [V] CTXTABLE_MTX + 0x30
     0x04BF8D0,          // KERNEL_SYM_MTX_LOCK_FLAGS [F] 14.22 function_map
     0x04BFE70,          // KERNEL_SYM_MTX_UNLOCK_FLAGS [F] 14.22 function_map
     0x03E85E4,          // KERNEL_SYM_RW_MEM [K] syscall_before -0x8f7a1c
